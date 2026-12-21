@@ -17,8 +17,8 @@
 🎓 B.E Computer Science & Engineering Student  
 🏫 Coimbatore Institute of Engineering and Technology  
 
-💻 Aspiring **Web Developer**  
-🚀 Interested in **Full Stack Development & Software Development**  
+💻 Aspiring **Data Science**  
+🚀 Interested in **Data Analysis & Software Development**  
 📚 Passionate about learning modern technologies and building scalable web applications  
 
 ---
