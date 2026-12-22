@@ -32,8 +32,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,flask,git,github,vscode,mysql&perline=9" />
-</p>
+ <img src="https://skillicons.dev/icons?i=python,powerbi,tableau,ai,machinelearning,html,css,flask,git,github,mysql" />
 
 ---
 
@@ -41,8 +40,9 @@
 
 <p align="center">
   <img src="https://img.icons8.com/color/48/000000/microsoft-word-2019--v1.png"/>
-  <img src="https://img.icons8.com/color/48/000000/microsoft-excel-2019--v1.png"/>
-  <img src="https://img.icons8.com/color/48/000000/chatgpt.png"/>
+<img src="https://img.icons8.com/color/48/000000/microsoft-excel-2019--v1.png"/>
+<img src="https://img.icons8.com/color/48/000000/power-bi.png"/>
+<img src="https://img.icons8.com/color/48/000000/chatgpt.png"/>
 </p>
 
 ---
