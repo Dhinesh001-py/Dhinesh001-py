@@ -32,7 +32,10 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
- <img src="https://skillicons.dev/icons?i=python,powerbi,tableau,ai,machinelearning,html,css,flask,git,github,mysql" />
+  <img src="https://skillicons.dev/icons?i=python,html,css,flask,git,github,mysql" />
+  <img src="https://img.icons8.com/color/48/000000/power-bi.png"/>
+  <img src="https://img.icons8.com/color/48/000000/tableau-software.png"/>
+</p>
 
 ---
 
