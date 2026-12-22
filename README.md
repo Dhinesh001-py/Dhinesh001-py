@@ -1,13 +1,13 @@
 <!-- 3D Animated Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=260&text=Dhinesh%20S&fontAlign=50&fontAlignY=40&color=gradient&desc=Web%20Developer%20%7C%20Full%20Stack%20Learner&descAlign=50&descAlignY=60&animation=twinkling"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=260&text=Dhinesh%20S&fontAlign=50&fontAlignY=40&color=gradient&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20Data%20Analytics&descAlign=50&descAlignY=60&animation=twinkling"/>
 </p>
 
 # Hi 👋 I'm Dhinesh S
 
 <p align="center">
-  <img 
-    src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=4000&pause=1000&color=36BCF7&center=true&vCenter=true&width=900&lines=Aspiring+Web+Developer;HTML+%7C+CSS+%7C+JavaScript+%7C+Python+%7C+SQL;Learning+Full+Stack+Development;Building+User+Friendly+Web+Apps"
+ <img 
+    src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=4000&pause=1000&color=36BCF7&center=true&vCenter=true&width=900&lines=Aspiring+Data+Analyst;Data+Analysis+%7C+Data+Science;Python+%7C+SQL+%7C+Excel+%7C+Power+BI;Exploring+Machine+Learning+%26+Data+Visualization"
     alt="Typing SVG" />
 </p>
 
